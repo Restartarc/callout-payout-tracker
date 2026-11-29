@@ -1,10 +1,10 @@
 {
   "newest": "35ChYtSvfHLDKo1Dfjs7kmRkAnPGXyhSsYGGG3r1gybmpMwZAsVyzyzEZHmzAdfdGpZc6Gb95Aw3PQbjicKigdkP",
-  "cursor": "5T9tB2uCmW99QfbB1BMFBFbrVYYHNNpyc1qVSsUJK6ZvADYUWtHTnKWKN1Fe8UitvMq55KQ9m943tmDVvSzztYDD",
+  "cursor": "2KVUoSds78gfK9GD66FTv2FUMVtEc4Kwpt6Y1qkFnVf3pioL6QYVT9K4rNR2fC3pcfHdCxKpYNxZ7o4tdUe4zCVd",
   "backfill_done": false,
-  "pages": 680,
-  "txs": 648606,
-  "payout_rows": 160881,
-  "funding_rows": 487838,
-  "head_checked_at": 1795909454
+  "pages": 692,
+  "txs": 659950,
+  "payout_rows": 160887,
+  "funding_rows": 499179,
+  "head_checked_at": 1795914716
 }
