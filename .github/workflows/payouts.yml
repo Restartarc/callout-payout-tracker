@@ -6,14 +6,11 @@
 name: Update payouts
 
 on:
-  schedule:
-    # Hourly checks through the evening, so the site follows the batch on its
-    # own whenever it starts (seen 19:15-21:05 UTC). A batch caught mid-run is
-    # tagged "still arriving" and completed by the next check.
-    - cron: "10 19-23 * * *"
-    - cron: "10 0-2 * * *"
-    # One long run a day, after the checks, to keep filling in older history.
-    - cron: "30 3 * * *"
+  # PAUSED 2026-12-17: no scheduled runs. To resume, restore this block:
+  # schedule:
+  #   - cron: "10 19-23 * * *"
+  #   - cron: "10 0-2 * * *"
+  #   - cron: "30 3 * * *"
   workflow_dispatch:
     inputs:
       minutes:
